@@ -3,7 +3,6 @@
 An agent that learns to land a spacecraft between two flags in Gymnasium's
 `LunarLander-v3` environment, trained from scratch using **Double DQN**.
 
-![Trained agent landing](lunarlander_ddqn_agent.gif)
 
 ## The environment
 
